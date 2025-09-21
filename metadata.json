@@ -1,0 +1,7 @@
+{
+  "name": "Guru - Tutor Marketplace",
+  "description": "A feature-rich platform that connects Indian students with qualified tutors. Features include advanced search, transparent pricing, and a seamless onboarding process for new tutors.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
